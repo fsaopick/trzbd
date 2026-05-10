@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+plotly
+streamlit
+pytest
+wordcloud
+xgboost
+catboost
+sentence-transformers
+
